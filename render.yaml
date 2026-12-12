@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: shristi-2-0
+    runtime: static
+    buildCommand: npm install && npm run build
+    staticPublishPath: ./dist
+    routes:
+      - type: rewrite
+        source: /*
+        destination: /index.html
